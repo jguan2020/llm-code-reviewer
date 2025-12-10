@@ -1,0 +1,21 @@
+# Bytecode and cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editor/project files
+.DS_Store
+.idea/
+.vscode/
+
+# Test/coverage artifacts
+.pytest_cache/
+htmlcov/
+coverage.xml
+
+# Logs
+*.log
